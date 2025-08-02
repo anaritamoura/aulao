@@ -16,3 +16,4 @@ if __name__ == '__main__':
     print(piano.play())
 
 print('hello')
+print('ana')
